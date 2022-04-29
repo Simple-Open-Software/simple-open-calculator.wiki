@@ -1,1 +1,7 @@
-### Making a theme
+# Making a theme
+This guide will take you through making a basic theme, if you want to make a more complex theme click this: [Complex themes](https://github.com/puppyfluf/simple-open-calculator)
+## Getting Ready 
+Create a folder, you can call it whatever you want.  
+Inside of the folder you just created, create a file called config.xml, and create a file called index.xml, create a file called colors.xml, finally create a file called images.xml.  
+Now let's make some folders, inside of your main folder, create a folder called images then, create a folder called objects.  
+**\*Note, for this to work the folders and files must be called the names above**
