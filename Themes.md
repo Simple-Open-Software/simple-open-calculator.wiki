@@ -1,7 +1,4 @@
 # Making a theme
-This guide will take you through making a basic theme, if you want to make a more complex theme click this: [Complex themes](https://github.com/puppyfluf/simple-open-calculator)
+This guide will take you through making a basic theme. See [complex themes](https://github.com/puppyfluf/simple-open-calculator) for info on how to make more complex themes.
 ## Getting Ready 
-Create a folder, you can call it whatever you want.  
-Inside of the folder you just created, create a file called config.xml, and create a file called index.xml, create a file called colors.xml, finally create a file called images.xml.  
-Now let's make some folders, inside of your main folder, create a folder called images then, create a folder called objects.  
-**\*Note, for this to work the folders and files must be called the names above**
+To start making a theme, create a folder for your skin. In that folder, create a file named config.xml and a file named index.xml. Then create a folder named "Resources". You can create as many files and folders as you want within the Resources folder. We recommend using SVGs for the resources.
